@@ -17,11 +17,8 @@ parquet = { workspace = true }
 tokio = { workspace = true }
 futures = { workspace = true }
 async-stream = { workspace = true }
-opendal = { workspace = true }
 bytes = { workspace = true }
 serde_json = { workspace = true }
 chrono = { workspace = true }
 mime = { workspace = true }
-
-[dev-dependencies]
-opendal = { workspace = true, features = ["services-fs"] }
+tracing = { workspace = true }
